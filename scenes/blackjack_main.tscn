@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://b4yplq7eqvscd"]
+
+[ext_resource type="Script" uid="uid://d4md1ny6typhx" path="res://scripts/blackjack_main.gd" id="1_nkorl"]
+[ext_resource type="Script" uid="uid://dso4ufdu6vn7n" path="res://scripts/player.gd" id="2_q2pfw"]
+
+[node name="blackjackMain" type="Control" unique_id=157945456]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_nkorl")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2118186714]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="." unique_id=1841095349]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="AspectRatioContainer" unique_id=671556700]
+layout_mode = 2
+color = Color(0.02745098, 0.44705883, 0, 1)
+
+[node name="Player" type="Node2D" parent="AspectRatioContainer/ColorRect" unique_id=2065125886]
+position = Vector2(0, -280)
+script = ExtResource("2_q2pfw")

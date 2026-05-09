@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://dfx110ca1es63"]
+
+[ext_resource type="Script" uid="uid://dwkf313h3ekh" path="res://scripts/main.gd" id="1_o5qli"]
+
+[node name="Main" type="Control" unique_id=1278181834]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_o5qli")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=85320355]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="." unique_id=1497071178]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="AspectRatioContainer" unique_id=454882172]
+layout_mode = 2
+color = Color(0.028385134, 0.4482475, 9.62615e-08, 1)
+
+[node name="Button" type="Button" parent="." unique_id=810548352]
+layout_mode = 0
+offset_left = 77.0
+offset_top = 805.0
+offset_right = 158.0
+offset_bottom = 836.0
+text = "BlackJack"
+
+[connection signal="resized" from="." to="." method="_on_resized"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
